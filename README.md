@@ -9,6 +9,7 @@ One row for each hour of 2024 at Orlando International Airport, with the weather
 | File | What it is |
 |---|---|
 | `orlando_2024_hourly.csv` | The data, 8,750 rows |
+| `simulation.html` | The animation. Download it and open it in a browser to play or scrub through it |
 | `check_dataset.py` | Downloads NOAA's raw files, applies the limits again and compares every row |
 
 ## Limits
@@ -49,3 +50,5 @@ In a few reports during Hurricane Milton the wind in `raw_report` is garbled, so
 ## Source
 
 NOAA Global Hourly (Integrated Surface Database), station 72205012815, from the [NOAA open data bucket](https://noaa-global-hourly-pds.s3.amazonaws.com/2024/72205012815.csv).
+
+The simulation and scripts were built with Claude.
